@@ -2,12 +2,12 @@ The general focus of the concept of space, as well with the elements that relate
 
 **Who is it for?** :This is for the science community or people interested in the idea of Space Travel or elements of Space. 
 ------------------
-**What is it for? :** To be able to put the idea of Space/Space Travel and contain it within a box.
+**What is it for?:** To be able to put the idea of Space/Space Travel and contain it within a box.
 ------------------
-**When will it be used? :**  It could be at anytime the user chooses, or in science/space based elements. 
+**When will it be used?:**  It could be at anytime the user chooses, or in science/space based elements. 
 ------------------
-**Why does it need to exist? :** The reason this needs to exist, is for people to get an interest or a simple education of things such as Gravity, Physics, Technology and Nature Forces that exist out in Space.
+**Why does it need to exist?:** The reason this needs to exist, is for people to get an interest or a simple education of things such as Gravity, Physics, Technology and Nature Forces that exist out in Space.
 ------------------
-**Where will it be used? :**  There are many places that this can be used from institutions, to schools, to home reasons and even more!
+**Where will it be used?:**  There are many places that this can be used from institutions, to schools, to home reasons and even more!
 ------------------
-**How does it work? :** It gives the user a sense of understand of the idea of Space and what it's like.
+**How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
