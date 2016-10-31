@@ -12,3 +12,6 @@ The general focus of the concept of space, as well with the elements that relate
 
 **How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
 
+## Process
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_164023.jpg]]
