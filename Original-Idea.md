@@ -15,3 +15,16 @@ The general focus of the concept of space, as well with the elements that relate
 ## Process
 
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_164023.jpg]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/Screen%20Shot%202016-10-31%20at%204.36.23%20PM.png]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/Screen%20Shot%202016-10-31%20at%204.38.26%20PM.png]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163502.jpg]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163519.jpg]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163526.jpg]]
+
+[[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163537.jpg]]
+
