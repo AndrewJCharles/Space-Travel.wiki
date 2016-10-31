@@ -1,6 +1,6 @@
 The general focus of the concept of space, as well with the elements that relate or in this specific case influence their ideas together. 
 
-**Who is it for?** :T1his is for the science community or people interested in the idea of Space Travel or elements of Space. 
+**Who is it for?** :This is for the science community or people interested in the idea of Space Travel or elements of Space. 
 
 **What is it for?:** To be able to put the idea of Space/Space Travel and contain it within a box.
 
@@ -25,10 +25,12 @@ The general focus of the concept of space, as well with the elements that relate
 **Printed Pieces/Parts** - **The pieces that have been planned and printed out. It shows how they would look and will be the start before being assembled for the piece.** 
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163502.jpg]]
 
-**Assembled Pieces Part 1** - **The parts have been organized 
+**Assembled Pieces Part 1** - **The parts have been organized in order by size and step. It is best to start with the 'Hologram' placement and put it within the Torus/Stand to be centered for when the projection is released from it.**
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163519.jpg]]
 
+**Assembled Pieces Part 2** - **The next step is to prepare the 'Hologram'/Stand and ensure that everything is alright to be placed. Then once it is confirmed it is best to then work with the Dome and try to place it on top of the combination of the two pieces.**
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163526.jpg]]
 
+**Assembled Pieces Part 3/Final** - **Once all the pieces have been put together and carefully aligned. It will be used for the main and final thing. As the 'Hologram' and the Dome will be the main sections for the entirely of this creation. For the 'Hologram' will be used for reflecting and projection, while the Dome can be used for helping to strengthening the projection from the 'Hologram'.  
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_163537.jpg]]
 
