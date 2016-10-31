@@ -13,9 +13,10 @@ The general focus of the concept of space, as well with the elements that relate
 **How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
 
 ## Process
-
+**Design Aspect/Sketch Concept** - **Figuring out the measurements and the design mockup of how design is made.**
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_164023.jpg]]
 
+**123D Design Model (Outline Version)** - *
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/Screen%20Shot%202016-10-31%20at%204.36.23%20PM.png]]
 
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/Screen%20Shot%202016-10-31%20at%204.38.26%20PM.png]]
