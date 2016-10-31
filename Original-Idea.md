@@ -1,6 +1,6 @@
 The general focus of the concept of space, as well with the elements that relate or in this specific case influence their ideas together. 
 
-**Who is it for?** :This is for the science community or people interested in the idea of Space Travel or elements of Space. 
+**Who is it for?** :T1his is for the science community or people interested in the idea of Space Travel or elements of Space. 
 
 **What is it for?:** To be able to put the idea of Space/Space Travel and contain it within a box.
 
@@ -11,3 +11,4 @@ The general focus of the concept of space, as well with the elements that relate
 **Where will it be used?:**  There are many places that this can be used from institutions, to schools, to home reasons and even more!
 
 **How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
+
