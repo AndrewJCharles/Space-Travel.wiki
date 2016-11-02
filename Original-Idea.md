@@ -12,6 +12,18 @@ The general focus of the concept of space, as well with the elements that relate
 
 **How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
 
+# Materials
+** Pico Projector
+** Raspberry Pi/Arduino 
+** Mirrors
+** Hollow Dome
+** Stand/Center
+** Tools
+** Gas/Particles 
+** Snowglobe (As a base/example)
+
+# Inputs & Outputs
+
 ## Process
 **Design Aspect/Sketch Concept** - **Figuring out the measurements and the design mockup of how the design can be made or work.**
 [[https://github.com/AndrewJCharles/Space-Travel/blob/master/20161031_164023.jpg]]
