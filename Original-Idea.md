@@ -13,23 +13,27 @@ The general focus of the concept of space, as well with the elements that relate
 **How does it work?:** It gives the user a sense of understand of the idea of Space and what it's like.
 
 ## Materials
-**Pico Projector:**
+**Pico Projector**
 
-**Raspberry Pi/Arduino:** 
+**Raspberry Pi/Arduino** 
 
-**Mirrors:**
+**Mirrors**
 
-**Hollow Dome:**
+**Hollow Dome**
 
-**Stand/Center:**
+**Stand/Center**
 
-**Tools:**
+**Tools**
 
-**Gas/Particles:**
+**Gas/Particles**
  
-**Snowglobe (As a base/example):**
+**Snowglobe (As a base/example)**
 
 ## Inputs & Outputs
+**Input: I want the user to experience this object by applying interactive elements that could be 'touched' or moved. Like a holographic type snowglobe for how it turns around when it is shaken up or moved in certain directions. So touching the dome like how touch screens are or moving the dome like snowglobes can add more interactivity for the user.
+
+**Output: Along with being viewed from many points of view or in this case the image would revolve around the dome's entirety. I do hope to add if I can a type of touch screen based aspect to zoom in & out or how certain touch aspects would cause it to move at different speeds/rates. 
+
 
 
 ## Process
