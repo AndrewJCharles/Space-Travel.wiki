@@ -1,17 +1,13 @@
-// color change effect for the lighting 
-
-// read gas sensor values
-
-// read air sensor change values
-
+Inputs
 // read air moisture values
+// read air sensor change values
+// read dust values
+// gather the values recorded/noted
+// 
 
-// picture rotation and image integration
-
-// image and projection values 
-
-// integration of gas and light changes
-
-// interaction between physical elements and lighting
-
+Outputs
+// map the recorded values to 
+// images gather and be made to provide videos. Works using on/off 
+// use organic or inorganic materials (i.e. sand/dust/glitter) 
+// add motor and use values for speed
 // 
