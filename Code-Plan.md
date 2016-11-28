@@ -1,4 +1,5 @@
 Inputs
+
 // read air moisture values
 
 // read air sensor change values
@@ -10,6 +11,7 @@ Inputs
 // 
 
 Outputs
+
 // map the recorded values to 
 
 // images gather and be made to provide videos. Works using on/off 
