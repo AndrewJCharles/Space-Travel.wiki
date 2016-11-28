@@ -1,4 +1,4 @@
-Inputs
+**Inputs**
 
 // read air moisture values
 
@@ -8,9 +8,11 @@ Inputs
 
 // gather the values recorded/noted
 
-// 
+// power of fan/motor 
 
-Outputs
+// how long it will take for fan to be in usage and power for it 
+
+**Outputs**
 
 // map the recorded values to 
 
@@ -20,4 +22,6 @@ Outputs
 
 // add motor and use values for speed
 
-// 
+// strength of how much air is input 
+
+// The type of effects that will be caused the the air power
