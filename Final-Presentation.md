@@ -1,3 +1,9 @@
+1) ServoTest.ino Code
+[ServoTest Code](https://github.com/AndrewJCharles/Space-Travel/blob/master/ServoTest/ServoTest.ino)
+
+ DHT11.ino Code
+[DHT11](https://github.com/AndrewJCharles/Space-Travel/blob/master/dht/dht.ino)
+
 http://i2.wp.com/www.circuitbasics.com/wp-content/uploads/2015/10/DHT11-Humidity-and-Temperature-Sensor-2.png
 
 2) Pictures of the Circuit Board(s).
@@ -13,11 +19,8 @@ http://i2.wp.com/www.circuitbasics.com/wp-content/uploads/2015/10/DHT11-Humidity
 ![](https://github.com/AndrewJCharles/Space-Travel/blob/master/unnamed-4.jpg)
 ![](https://github.com/AndrewJCharles/Space-Travel/blob/master/unnamed-5.jpg)
 
-4) ServoTest.ino Code
-[ServoTest Code](https://github.com/AndrewJCharles/Space-Travel/blob/master/ServoTest/ServoTest.ino)
-
-5) DHT11.ino Code
-[DHT11](https://github.com/AndrewJCharles/Space-Travel/blob/master/dht/dht.ino)
+4) 3D ScreenShot
+[3D ScreenShot](https://github.com/AndrewJCharles/Space-Travel/blob/master/Screen%20Shot%202016-12-19%20at%204.05.49%20PM.png)
 
 Bugs & Errors & Progress
 * Got the DHT Sensor to work despite multiple failures.
